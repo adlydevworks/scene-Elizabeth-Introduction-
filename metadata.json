@@ -1,0 +1,6 @@
+{
+  "name": "Elizabeth - Character Reveal",
+  "description": "Cinematic character introduction scene featuring Elizabeth, Director of JHDD (Japan Human Defense Department) in a Japanese seinen psychological-thriller manga aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
